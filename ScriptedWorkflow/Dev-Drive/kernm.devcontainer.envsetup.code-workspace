@@ -1,12 +1,20 @@
 {
 	"folders": [
 		{
-			"name": "Current Project Folder",
+			"name": "Root Folder",
 			"path": "."
 		},
 		{
+			"name": "Current Project Folder",
+			"path": "K:\\By\\github\\Skyhoshi\\VHDXToFolders"
+		},
+		{
 			"name": "OneDrive Scripts Folder",
-			"path": "C:\\Users\\marcus.SORAFAMILY\\OneDrive\\Scripts"
+			"path": "C:/Users/marcus.SORAFAMILY/OneDrive/Scripts"
+		},
+		{
+			"name": "WindowsPowerShell",
+			"path": "C:/Users/marcus.SORAFAMILY/Documents/WindowsPowerShell"
 		},
 		{
 			"name": "Documents Powershell Folder",
@@ -21,7 +29,11 @@
 			"path": "C:/Program Files/PowerShell/7"
 		},
 		{
+			"name": "Shared Virtual Hard Drive Storage",
 			"path": "E:/Shared Virtual Hard Drive Storage"
+		},
+		{
+			"path": "../../../powershell/src"
 		}
 	],
 	"settings": {

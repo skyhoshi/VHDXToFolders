@@ -28,7 +28,7 @@ if ($MyInvocation.InvocationName -ne '.') {
         'List' { $Drives }
         'Sync' {
             $syncParameters = @{ Drives = $Drives }
-            foreach ($parameterName in @('WhatIf', 'Confirm')) {
+            foreach ($parameterName in @('WhatIf', 'Confirm')) { 
                 if ($PSBoundParameters.ContainsKey($parameterName)) {
                     $syncParameters[$parameterName] = $PSBoundParameters[$parameterName]
                 }

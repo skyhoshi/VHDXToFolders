@@ -21,6 +21,10 @@ Please Note, this process does NOT include the ability to bit-locker or encrypt 
 
 ## Project Description
 
+For a reusable, verified migration with `-WhatIf`, a default 1 TB dynamic VHDX,
+and optional source-backup removal, see the new [FolderVhdx module](Modules/FolderVhdx/README.md).
+The older scripts and their known limitations remain unchanged.
+
 This project starts as a functionless script (meaning you have to edit the script to get it to work with your specific parameters)
 
 The purpose of this script is to generate a VHDX File and mount the VHDX Drive in place of the selected folder and copy the contents (if any) to the new Folder Mounted Drive that can be on the main Drive or secondary drive.
