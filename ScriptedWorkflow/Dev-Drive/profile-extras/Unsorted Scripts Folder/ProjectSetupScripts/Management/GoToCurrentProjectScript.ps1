@@ -1,4 +1,4 @@
-. "C:\Users\kernm\OneDrive - Farm Credit Services of America\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
+. "$env:OneDriveCommercial\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
 # Write-Host "Loading Current Project Navigation Script(s)" -ForegroundColor Cyan;
 # Write-Host "Loading Current-Scripts from: $PSCommandPath" -ForegroundColor Cyan;
 # Write-Host "Loading Current-Project from: $PSCommandPath" -ForegroundColor Cyan;
@@ -17,7 +17,7 @@
 # }
 function Current-Scripts {
     
-    Set-Location "C:\Users\kernm\OneDrive - Farm Credit Services of America\PowerShell\"
+    Set-Location "$env:OneDriveCommercial\PowerShell\"
 }
 $valueScriptslias = (Get-Alias -Name "scripts" -ErrorAction Ignore)
 if ($null -eq $valueScriptslias) {
@@ -45,7 +45,7 @@ if ($null -eq $valueCNPAlias) {
     New-Alias -Name cnp -Value Current-Project -Description "Takes you to your current project" -Scope Global
 }
 function Goto-PSJunkScripts {
-    Set-Location "C:\Users\kernm\OneDrive - Farm Credit Services of America\PowerShell\Scripts\Unsorted Single Scripts"
+    Set-Location "$env:OneDriveCommercial\PowerShell\Scripts\Unsorted Single Scripts"
 }
 
 function Start-TestProject {

@@ -1,7 +1,7 @@
 #required WebAdministration
 $versionMinimum = [Version]'5.1.0.0'
 $versionMaximum = [Version]'5.1.99999.999'
-. "C:\Users\kernm\OneDrive - Farm Credit Services of America\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
+. "$env:OneDriveCommercial\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
 
 Write-WARNING "THIS SCRIPT MUST BE RUN IN Powershell 5.1 or LESS (NOT COMPATABILE WITH Powersehll 6 or 7 due to the module not working/being compatable)"
 if ($versionMinimum -gt $PSVersionTable.PSVersion -AND $versionMaximum -lt $PSVersionTable.PSVersion) { 

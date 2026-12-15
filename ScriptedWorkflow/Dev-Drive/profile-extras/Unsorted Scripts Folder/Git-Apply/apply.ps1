@@ -1,4 +1,4 @@
-. "C:\Users\kernm\OneDrive - Farm Credit Services of America\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
+. "$env:OneDriveCommercial\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
 Write-Host "Loading Git Apply Patching"
 function Set-Patch {
     Write-Host "Currently no patch has been set to be applied"

@@ -4,7 +4,7 @@ GO
 DECLARE @DatabaseName NVARCHAR(90) = 'PaymentHistory'
 DECLARE @DatabaseRoleName NVARCHAR(90)=  @DatabaseName + '_Role'
 DECLARE @UsernamePrefix NVARCHAR(90) = @DatabaseName;
-DECLARE @ManagedServiceAccount NVARCHAR(90) = 'FCSAMERICA\PayHist_msa_O$'
+DECLARE @ManagedServiceAccount NVARCHAR(90) = '<Domain>\PayHist_msa_O$'
 
 /*CREATE the Server Login*/
 

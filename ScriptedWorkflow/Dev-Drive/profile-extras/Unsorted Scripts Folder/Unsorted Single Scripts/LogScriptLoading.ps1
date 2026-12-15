@@ -1,5 +1,5 @@
 Write-Host "Loading Current Project Navigation Script(s)";
-. "C:\Users\kernm\OneDrive - Farm Credit Services of America\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
+. "$env:OneDriveCommercial\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
 
 ##Import-Module "C:\Applications\kernm\modules\scoop-completion";
 #. "C:\Users\kernm\source\SolutionsEnablementRepos\Hybrid-Cloud.Utilities\KARI.Reporter\src\PowerShell\DatabaseMigrationShortcuts.ps1" 

@@ -3,14 +3,14 @@ HelpUri             :
 ScriptBlock         : 
                           Import-Module WebAdministration
                           Import-Module IISAdministration
-                          . "C:\Users\kernm\OneDrive - Farm Credit Services of America\PowerShell\Scripts\IISManagement\IISManagement.ps1"
+                          . "$env:OneDriveCommercial\PowerShell\Scripts\IISManagement\IISManagement.ps1"
                       
 CmdletBinding       : False
 DefaultParameterSet : 
 Definition          : 
                           Import-Module WebAdministration
                           Import-Module IISAdministration
-                          . "C:\Users\kernm\OneDrive - Farm Credit Services of America\PowerShell\Scripts\IISManagement\IISManagement.ps1"
+                          . "$env:OneDriveCommercial\PowerShell\Scripts\IISManagement\IISManagement.ps1"
                       
 Options             : None
 Description         : 
@@ -516,13 +516,13 @@ ParameterSets       : {}
 HelpUri             : 
 ScriptBlock         : 
                           
-                          Set-Location "C:\Users\kernm\OneDrive - Farm Credit Services of America\PowerShell\"
+                          Set-Location "$env:OneDriveCommercial\PowerShell\"
                       
 CmdletBinding       : False
 DefaultParameterSet : 
 Definition          : 
                           
-                          Set-Location "C:\Users\kernm\OneDrive - Farm Credit Services of America\PowerShell\"
+                          Set-Location "$env:OneDriveCommercial\PowerShell\"
                       
 Options             : None
 Description         : 
@@ -853,12 +853,12 @@ ParameterSets       : {}
 
 HelpUri             : 
 ScriptBlock         : 
-                          Set-Location "C:\Users\kernm\OneDrive - Farm Credit Services of America\PowerShell\Scripts\Unsorted Single Scripts"
+                          Set-Location "$env:OneDriveCommercial\PowerShell\Scripts\Unsorted Single Scripts"
                       
 CmdletBinding       : False
 DefaultParameterSet : 
 Definition          : 
-                          Set-Location "C:\Users\kernm\OneDrive - Farm Credit Services of America\PowerShell\Scripts\Unsorted Single Scripts"
+                          Set-Location "$env:OneDriveCommercial\PowerShell\Scripts\Unsorted Single Scripts"
                       
 Options             : None
 Description         : 
@@ -1135,7 +1135,7 @@ ScriptBlock         :
                       
                           # Find all files referenced in this script    
                           $scriptPath = (Get-PSCallStack | Select-Object -ExpandProperty ScriptName | Where-Object { Test-Path $_ })[1];
-                          $scriptPath = "C:\Users\kernm\OneDrive - Farm Credit Services of America\PowerShell\profile.ps1";
+                          $scriptPath = "$env:OneDriveCommercial\PowerShell\profile.ps1";
                           Write-Host "Analyzing script file: $scriptPath" -ForegroundColor Cyan
                           $ast = [Parser]::ParseFile($scriptPath, [ref]$null, [ref]$null)
                       
@@ -1194,7 +1194,7 @@ Definition          :
                       
                           # Find all files referenced in this script    
                           $scriptPath = (Get-PSCallStack | Select-Object -ExpandProperty ScriptName | Where-Object { Test-Path $_ })[1];
-                          $scriptPath = "C:\Users\kernm\OneDrive - Farm Credit Services of America\PowerShell\profile.ps1";
+                          $scriptPath = "$env:OneDriveCommercial\PowerShell\profile.ps1";
                           Write-Host "Analyzing script file: $scriptPath" -ForegroundColor Cyan
                           $ast = [Parser]::ParseFile($scriptPath, [ref]$null, [ref]$null)
                       

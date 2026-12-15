@@ -1,5 +1,5 @@
 #Requires -Modules WebAdministration  -RunAsAdministrator 
-. "C:\Users\kernm\OneDrive - Farm Credit Services of America\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
+. "$env:OneDriveCommercial\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
 
 Write-Host "Loading IIS Management Scripts"
 Write-Host "Current State of Debug Mode: $DebugMode"

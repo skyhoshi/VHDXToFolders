@@ -1,5 +1,5 @@
 # C:\Users\kernm\.nuget\packages\nunit.consolerunner\3.16.3\tools\nunit3-console.exe
-. "C:\Users\kernm\OneDrive - Farm Credit Services of America\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
+. "$env:OneDriveCommercial\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
 
 function Run-LNP {
     # param (

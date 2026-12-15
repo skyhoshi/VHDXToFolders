@@ -1,5 +1,5 @@
 Write-Host "Loading MiniCube NetScope Certificate Methods... " 
-. "C:\Users\kernm\OneDrive - Farm Credit Services of America\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
+. "$env:OneDriveCommercial\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
 function New-MinicubeNetScopeCerts {
     $netscopeCertStore = "~/.fcsamerica/k8s/certificates/netscope"
     New-Item -Path "$netscopeCertStore" -ItemType Directory -ErrorAction Ignore

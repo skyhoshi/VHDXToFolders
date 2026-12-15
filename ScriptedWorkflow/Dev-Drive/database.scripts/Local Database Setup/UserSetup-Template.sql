@@ -4,7 +4,7 @@ GO
 DECLARE @DatabaseName NVARCHAR(90) = ''
 DECLARE @DatabaseRoleName NVARCHAR(90)=  @DatabaseName + '_Role'
 DECLARE @UsernamePrefix NVARCHAR(90) = @DatabaseName;
-DECLARE @ManagedServiceAccount NVARCHAR(90) = 'FCSAMERICA\<MSA_USER>_msa_O$'
+DECLARE @ManagedServiceAccount NVARCHAR(90) = '<Domain>\<MSA_USER>_msa_O$'
 
 /*CREATE the Server Login*/
 

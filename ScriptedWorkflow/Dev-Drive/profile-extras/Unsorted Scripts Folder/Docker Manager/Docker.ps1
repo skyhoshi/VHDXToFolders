@@ -1,6 +1,6 @@
 Write-Host "Loading Docker Methods... " 
-. "C:\Users\kernm\OneDrive - Farm Credit Services of America\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
-. "C:\Users\kernm\OneDrive - Farm Credit Services of America\Documents\PowerShell\Scripts\Docker Manager\ProjectInformationBuilding.ps1"
+. "$env:OneDriveCommercial\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
+. "$env:OneDriveCommercial\Documents\PowerShell\Scripts\Docker Manager\ProjectInformationBuilding.ps1"
 
 # $ProjectIndex =0;
 

@@ -1,4 +1,4 @@
-. "C:\Users\kernm\OneDrive - Farm Credit Services of America\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
+. "$env:OneDriveCommercial\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
 
 Write-Host "Loading Setup IIS App Pool Functions"
 $versionMinimum = [Version]'5.1.0.0'

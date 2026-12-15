@@ -52,7 +52,7 @@ function InitilizeProfiles {
 }
 
 function Current-Scripts {
-    $PowershellLocalProfileScriptStorage = "~\OneDrive - Farm Credit Services of America\PowerShell\"
+    $PowershellLocalProfileScriptStorage = "~\$env:OneDriveCommercial\PowerShell\"
     if ((Test-Path $PowershellLocalProfileScriptStorage )) {
         Set-Location $PowershellLocalProfileScriptStorage 
     }
@@ -90,7 +90,7 @@ This Method needs to be updated manually. I was attempting to tie it to an envir
 
 
 function Goto-PSJunkScripts {
-    Set-Location "C:\Users\kernm\OneDrive - Farm Credit Services of America\PowerShell\Scripts\Unsorted Single Scripts"
+    Set-Location "$env:OneDriveCommercial\PowerShell\Scripts\Unsorted Single Scripts"
 }
 
 function Start-TestProject {

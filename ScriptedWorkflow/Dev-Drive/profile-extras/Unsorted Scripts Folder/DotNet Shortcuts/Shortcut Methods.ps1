@@ -1,4 +1,4 @@
-. "C:\Users\kernm\OneDrive - Farm Credit Services of America\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
+. "$env:OneDriveCommercial\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
 Write-Host "Loading Dotnet Shortcuts"
 Write-Host "Clean-ProjectBuild : Manually clears out the **\obj and **\bin folder recursively for all items with the D Attribute"
 function Clean-ProjectBuild {

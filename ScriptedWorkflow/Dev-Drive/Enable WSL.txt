@@ -27,7 +27,7 @@ winget install --id LINQPad.LINQPad.8 -e --source winget
 
 PowerShell 7.5.4
 Loading Current User All Host Profile.
-Running Test-DriveLetter from: C:\Users\kernm\OneDrive - Farm Credit Services of America\Documents\PowerShell\profile.ps1
+Running Test-DriveLetter from: $env:OneDriveCommercial\Documents\PowerShell\profile.ps1
 Drive Letter D: is already mounted.
 
 Microsoft (R) SQL Server Installer

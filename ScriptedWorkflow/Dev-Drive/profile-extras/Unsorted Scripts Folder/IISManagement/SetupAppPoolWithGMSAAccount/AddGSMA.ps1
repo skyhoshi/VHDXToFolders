@@ -1,5 +1,5 @@
 Write-Host "Loading (Un)Install FCSA Service Account Functions"
-. "C:\Users\kernm\OneDrive - Farm Credit Services of America\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
+. "$env:OneDriveCommercial\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
 
 function Install-FCSAServiceAccount {
     [CmdletBinding()]

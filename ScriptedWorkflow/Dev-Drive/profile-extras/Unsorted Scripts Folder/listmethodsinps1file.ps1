@@ -65,7 +65,7 @@ function Output-FullListOfCustomMethods {
 
     # Find all files referenced in this script    
     $scriptPath = (Get-PSCallStack | Select-Object -ExpandProperty ScriptName | Where-Object { Test-Path $_ })[1];
-    $scriptPath = "C:\Users\kernm\OneDrive - Farm Credit Services of America\PowerShell\profile.ps1";
+    $scriptPath = "$env:OneDriveCommercial\PowerShell\profile.ps1";
     if ($WriteToHost) {
         Write-Host "Analyzing script file: $scriptPath" -ForegroundColor Cyan
     }

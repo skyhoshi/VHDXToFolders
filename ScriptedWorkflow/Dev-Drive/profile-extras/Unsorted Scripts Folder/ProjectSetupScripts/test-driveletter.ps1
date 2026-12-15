@@ -1,4 +1,4 @@
-. "C:\Users\kernm\OneDrive - Farm Credit Services of America\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
+. "$env:OneDriveCommercial\Documents\PowerShell\Scripts\listmethodsinps1file.ps1"
 Write-Host "Loading Drive Letter Testing Method"
 function Test-DriveLetter {
     param (
@@ -45,4 +45,4 @@ Test-DriveLetter "K:\"
 Test-DriveLetter -DriveLetterToTest "S:`/"
 Test-DriveLetter -DriveLetterToTest "K:`/" #>
 
-#$Error.Clear() && . "C:\Users\kernm\OneDrive - Farm Credit Services of America\PowerShell\Scripts\ProjectSetupScripts\test-driveletter.ps1" && $Error.Count
+#$Error.Clear() && . "$env:OneDriveCommercial\PowerShell\Scripts\ProjectSetupScripts\test-driveletter.ps1" && $Error.Count

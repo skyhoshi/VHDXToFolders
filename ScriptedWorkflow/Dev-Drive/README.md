@@ -49,7 +49,7 @@ You can do nearly the same thing as above but instead. the profile object is a s
 
 it points to
 ```
-C:\Users\<USERNAME>\OneDrive - Farm Credit Services of America\WindowsPowerShell\Microsoft.PowerShell_profile.ps1
+C:\Users\<USERNAME>\$env:OneDriveCommercial\WindowsPowerShell\Microsoft.PowerShell_profile.ps1
 ```
 
 Other than syntax this is the largest difference between the two powershell profiles.  
