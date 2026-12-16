@@ -8,6 +8,22 @@ Describe 'FolderVhdx packaging' {
         @($manifest.ExportedFunctions.Keys).Count | Should Be 1
         $manifest.ExportedFunctions.Keys | Should Be 'ConvertTo-FolderVhdx'
     }
+
+    It 'Includes a valid empty startup registry and example' {
+        $registryPath = Join-Path $PSScriptRoot 'Migrations.json'
+        $examplePath = Join-Path $PSScriptRoot 'Migrations.example.json'
+        @(Get-Content -LiteralPath $registryPath -Raw | ConvertFrom-Json).Count | Should Be 0
+        $example = @(Get-Content -LiteralPath $examplePath -Raw | ConvertFrom-Json)[0]
+        $example.SourcePath | Should Not BeNullOrEmpty
+        $example.VhdxPath | Should Not BeNullOrEmpty
+        $example.Enabled | Should Be $true
+    }
+
+    It 'Includes startup and scheduled-task installer scripts' {
+        (Test-Path -LiteralPath (Join-Path $PSScriptRoot 'Start-FolderVhdxMigrations.ps1') -PathType Leaf) | Should Be $true
+        (Test-Path -LiteralPath (Join-Path $PSScriptRoot 'Install-FolderVhdxStartupTask.ps1') -PathType Leaf) | Should Be $true
+        (Test-Path -LiteralPath (Join-Path $PSScriptRoot 'STARTUP.md') -PathType Leaf) | Should Be $true
+    }
 }
 
 InModuleScope FolderVhdx {

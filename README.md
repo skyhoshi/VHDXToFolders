@@ -23,6 +23,8 @@ Please Note, this process does NOT include the ability to bit-locker or encrypt 
 
 For a reusable, verified migration with `-WhatIf`, a default 1 TB dynamic VHDX,
 and optional source-backup removal, see the new [FolderVhdx module](Modules/FolderVhdx/README.md).
+To mount migrated folders automatically before logon, use the
+[startup registry and walkthrough](Modules/FolderVhdx/STARTUP.md).
 The older scripts and their known limitations remain unchanged.
 
 This project starts as a functionless script (meaning you have to edit the script to get it to work with your specific parameters)

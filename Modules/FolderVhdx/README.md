@@ -82,9 +82,13 @@ and mounted disk in place for inspection; neither is deleted. Stop writers and
 recover manually before retrying. Backup-removal errors are terminating errors,
 not reported as successful moves.
 
-This module does **not** create startup tasks or guarantee attachment after a
-restart. Do not let Steinberg write into an unmounted directory. After reboot,
-attach the VHDX as Administrator and check the folder access path before use:
+The startup automation for migrated folders is separate from the migration
+command. It registers a boot-time `SYSTEM` task that mounts entries from
+`Migrations.json` before logon. Follow [STARTUP.md](STARTUP.md) to configure,
+test, and register it.
+
+For a manual attachment after reboot, attach the VHDX as Administrator and
+check the folder access path before use:
 
 ```powershell
 Mount-VHD -Path $migration.VhdxPath -NoDriveLetter
