@@ -20,7 +20,7 @@ function ConvertTo-FolderVhdxRecord {
             throw "Record ${RecordNumber}: $column is required."
         }
     }
-    $unknown = @($columns | Where-Object { $_ -notin @('SourcePath', 'VhdxPath', 'SizeBytes', 'VolumeLabel', 'Ready') })
+    $unknown = @($columns | Where-Object { $_ -notin @('SourcePath', 'VhdxPath', 'InitialSizeNeeded', 'SizeBytes', 'VolumeLabel', 'Ready') })
     if ($unknown.Count -gt 0) {
         throw "Record ${RecordNumber}: unsupported columns: $($unknown -join ', ')."
     }
