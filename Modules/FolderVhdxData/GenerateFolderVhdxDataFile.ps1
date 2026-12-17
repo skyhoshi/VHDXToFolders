@@ -9,10 +9,14 @@ Import-Module ImportExcel
 #>
 
 $ListStorageLocation = "C:\Users\marcus.SORAFAMILY\.config\VHDXToFolders\FolderVhdx.Full.xlsx"
-$DefaultVhdxSize = 1TB;
 $DefaultLocalVhdxPath = 'E:\Shared Virtual Hard Drive Storage\AppData Drives\Local\'
 $DefaultRoamingVhdxPath = 'E:\Shared Virtual Hard Drive Storage\AppData Drives\Roaming\'
+$DefaultVhdxSize = 1TB;
 $Exclusions = @(".*", "Temp", "Microsoft", "Programs", "Packages", "Speech");
+
+$ListStorageLocation = "$env:USERPROFILE\.config\VHDXToFolders\FolderVhdx.Full.xlsx"
+$DefaultLocalVhdxPath = 'C:\Shared Virtual Hard Drive Storage\AppData Drives\Local\'
+$DefaultRoamingVhdxPath = 'C:\Shared Virtual Hard Drive Storage\AppData Drives\Roaming\'
 
 #Get Folders from ~/AppData/Local
 $localAppDataFolders = @(Get-ChildItem -Path "$env:LOCALAPPDATA" -Directory -Exclude $Exclusions)
